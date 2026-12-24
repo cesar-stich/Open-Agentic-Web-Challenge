@@ -21,6 +21,12 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 
 ## Entradas
 
+### 2026-12-24 (plantilla)
+
+- La forma de trabajo se pasó a [base-proyectos](https://github.com/cesar-stich/base-proyectos), para usarla en
+  cualquier proyecto. Añade candados, descarga al abrir y `/construir`. Es pública por decisión propia.
+- Falta probarla en Windows. Este repo no la usa todavía: primero toca elegir la idea.
+
 ### 2026-12-24 (tarea 002)
 
 **Hecho**
