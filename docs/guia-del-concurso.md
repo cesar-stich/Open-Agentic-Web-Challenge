@@ -1,7 +1,8 @@
 # Guía del concurso, en simple
 
-Resumen en español para entender el concurso y empezar. Las fuentes son la
-[convocatoria](convocatoria-devpost.md) y los [documentos oficiales](oficial/LEEME.md).
+Resumen en español para entender el concurso y empezar. Si algo no coincide, mandan las
+[reglas oficiales](reglas-oficiales.md). Otras fuentes: la [convocatoria](convocatoria-devpost.md) y el
+[repo oficial](../vendor/agentic-web/README.md).
 
 ## 1. De qué trata
 
@@ -50,13 +51,39 @@ sitio si pone un proxy.
 - **sly_data:** datos privados que no se comparten con otros sitios salvo permiso explícito.
 - **Capacidad *grounded*:** herramienta que da datos o acciones reales, para que el agente no invente.
 
-## 3. Fechas
+## 3. Fechas y reglas clave
 
-| Qué | Cuándo |
+| Qué | Hora de Perú |
 | --- | --- |
-| Inicio | 12 nov 2026 |
-| **Cierre de entregas** | **11 ene 2027, 11:00 am hora de Perú (16:00 UTC)** |
-| Ganadores | "Davos 2027", según worldwideagenticweb.org, sin fecha exacta |
+| Inicio | 11 nov 2026, 11:00 pm |
+| **Cierre de entregas** | **11 ene 2027, 11:00 am** |
+| Evaluación | 11 ene, 1:00 pm, al 18 ene 2027, 8:00 pm |
+| Ganadores | Alrededor del 19 ene 2027, 11:00 am |
+
+**Quién puede participar**
+
+- Mayores de edad, solos, en equipo o como organización. No se fija un tamaño máximo de equipo.
+- Perú no aparece entre los lugares excluidos (Brasil, Quebec, Rusia, Crimea, Cuba, Irán, Corea del
+  Norte y países sancionados por EE. UU.). La lista es "incluyendo, pero no limitada a".
+- Un equipo nombra a un representante, que entrega y recibe el premio.
+
+**El proyecto**
+
+- **Todo el material va en inglés**, o con traducción al inglés: video, descripción e instrucciones de prueba.
+- Trabajo original y propio. Se puede usar código abierto si se respeta su licencia **y se construye
+  algo encima**: copiar el ejemplo de la pizzería no basta.
+- Puede ser nuevo, o anterior si se actualizó de forma importante desde el inicio. En ese caso hay que explicarlo.
+- Debe funcionar gratis y sin restricciones **hasta que termine la evaluación** (18 ene).
+- Varias entregas por persona están bien si son sustancialmente distintas. Cada una gana un premio como máximo.
+- Tras el cierre ya no se puede modificar la entrega.
+- El proyecto sigue siendo tuyo. Los organizadores pueden usarlo para evaluar y promocionar, incluidos
+  nombre, voz e imagen, durante tres años.
+
+**Si ganas**
+
+- Verifican identidad y piden formularios (para no residentes en EE. UU., normalmente W-8BEN), con 10 días hábiles para devolverlos.
+- Pagan dentro de los 60 días posteriores a recibirlos. Impuestos y comisiones corren por cuenta del
+  ganador, y pueden retener una parte.
 
 ## 4. Premios
 
@@ -65,7 +92,7 @@ sitio si pone un proxy.
 | 1.º | $5,000 | $1,500 |
 | 2.º | $3,000 | $750 |
 | 3.º | $2,000 | $500 |
-| Premio *Employee* | - | $250 |
+| Premio *Employee* (solo empleados de los organizadores) | - | $250 |
 
 Todos incluyen SWAG y promoción social.
 
@@ -85,9 +112,9 @@ podemos correr nosotros**, así que hay que llegar con `Result: PASS`. Lo esenci
 - La clave del visitante solo va al proveedor del modelo.
 - Ninguna clave escrita en el código ni en los archivos publicados.
 
-Con un agente y un sitio basta para pasar, aunque la sección 6 de la especificación pide dos agentes
-y cargar una red de un segundo sitio. Detalle en
-[conformance/README.md](oficial/conformance/README.md#what-it-checks).
+Con un agente y un sitio basta para pasar (lo confirmó un organizador), aunque conectar con un segundo
+sitio es lo que mejor muestra la idea del concurso. Detalle en
+[conformance/README.md](../vendor/agentic-web/conformance/README.md#what-it-checks).
 
 ### Criterios de los jueces
 
@@ -98,12 +125,14 @@ y cargar una red de un segundo sitio. Detalle en
 | Impacto potencial | ¿Resuelve un problema real y específico de un público real? ¿Comparte herramientas con la comunidad? |
 | Calidad de la idea | ¿Es creativa y no obvia? ¿Se nota que entienden el problema? |
 
-La convocatoria que tenemos no indica cuánto pesa cada uno.
+Los cuatro **pesan lo mismo**. En un empate decide el primero de la lista (implementación), luego el
+siguiente, y así. Los jueces **no están obligados a probar el sitio**: pueden puntuar solo con el
+video, el texto y las capturas, así que esos tres tienen que contar bien el proyecto.
 
 ### La competencia
 
-La [lista oficial](oficial/agentic_websites.md) ya tiene 288 filas (varios proyectos ocupan más de
-una). Al leerla se ven temas muy repetidos: auditores de confianza y seguridad para agentes, derechos
+La [lista oficial](../vendor/agentic-web/docs/agentic_websites.md) ya tiene 288 filas (varios proyectos ocupan más de
+una; copia del 23 dic 2026). Al leerla se ven temas muy repetidos: auditores de confianza y seguridad para agentes, derechos
 de pasajeros aéreos, retiros de productos, objetos perdidos, cotizaciones y compras, viajes. Antes de
 elegir una idea hay que buscarla ahí. También hay varios casos locales muy concretos (Corea,
 Indonesia, India, Kenia), un camino que podría servir con un problema peruano bien conocido.
@@ -112,7 +141,8 @@ Indonesia, India, Kenia), un camino que podría servir con un problema peruano b
 
 - [ ] Registro en [Devpost](https://cognizant-agenticweb.devpost.com/)
 - [ ] URL pública del sitio, con `Result: PASS` en el verificador
-- [ ] Código abierto, con licencia
+- [ ] Código abierto con licencia (la convocatoria dice que todo es open source; las reglas no exigen una licencia concreta)
+- [ ] Todo en inglés o con traducción al inglés
 - [ ] Descripción de funciones y características
 - [ ] Video de menos de 2 minutos, público en YouTube, con el proyecto corriendo en el navegador y
       **una persona del equipo explicando (no voz de IA)**, sin marcas ni música de terceros sin permiso
@@ -123,58 +153,56 @@ Indonesia, India, Kenia), un camino que podría servir con un problema peruano b
 
 ## 7. Cómo empezar
 
-Se necesita Node.js 22 o superior y Chrome.
+Se necesita Node.js 22 o superior y Chrome. El repo oficial ya está copiado en `vendor/agentic-web`,
+así que estos comandos funcionan desde la raíz de este repo.
 
-Clonar el repo oficial, que trae ejemplos, runtime, skill y verificador:
-
-```bash
-git clone https://github.com/cognizant-ai-labs/agentic-web.git
-```
-
-Entrar a la carpeta:
+Probar el ejemplo de la pizzería y abrir <http://localhost:8080/>:
 
 ```bash
-cd agentic-web
-```
-
-Probar el ejemplo de la pizzería y abrir `http://[::1]:8083/`:
-
-```bash
-node skills/agentify-website/scripts/serve_site.mjs examples/marrow_point_pizza_agentified --host ::1 --port 8083
+node vendor/agentic-web/skills/agentify-website/scripts/serve_site.mjs vendor/agentic-web/examples/marrow_point_pizza_agentified --port 8080
 ```
 
 Para que el chat responda hace falta una clave (Otari, OpenRouter, OpenAI u otra compatible) con un
-límite de gasto bajo.
+límite de gasto bajo. El botón **Connect with OpenRouter** usa un modelo gratis, con pocas solicitudes por día.
+
+Verificar ese sitio local, desde otra terminal:
+
+```bash
+node vendor/agentic-web/conformance/check_site.mjs http://localhost:8080/ --local-site
+```
 
 Verificar un sitio ya publicado:
 
 ```bash
-node conformance/check_site.mjs https://tu-sitio.example/
+node vendor/agentic-web/conformance/check_site.mjs https://tu-sitio.example/
 ```
 
 El verificador ejecuta las acciones del sitio, así que no se debe conectar a pedidos o reservas reales.
 
+Traer la última versión del repo oficial (cambia seguido, conviene hacerlo antes de entregar):
+
+```bash
+bash scripts/actualizar-oficial.sh
+```
+
 Camino sugerido:
 
 1. Probar el ejemplo de la pizzería y leer su `.network.json`.
-2. Elegir un problema concreto y un público concreto.
+2. Elegir un problema y un público concretos con [ideas.md](ideas.md).
 3. Hacer la página normal, sin IA.
-4. Agentificarla con el skill `agentify-website` del repo oficial.
+4. Agentificarla con el [skill oficial](../vendor/agentic-web/skills/agentify-website/SKILL.md).
 5. Publicarla temprano y pasar el verificador.
 6. Conectarla con un segundo sitio.
-7. Pulir el diseño, grabar el video y entregar antes del último día.
+7. Decidir quién paga el modelo. Con BYOK, un juez sin clave no puede chatear. Con
+   [un proxy propio](../vendor/agentic-web/skills/agentify-website/references/bundle_and_hosting.md#paying-for-visitors-model-calls)
+   y límite de gasto, prueba al instante.
+8. Pulir el diseño, grabar el video en inglés o con traducción, y entregar antes del último día.
 
-## 8. Pendiente de confirmar
+## 8. Dudas abiertas
 
-Devpost bloqueó la lectura automática de sus páginas, así que esto **no está verificado**. Hay que
-abrir las [reglas completas](https://cognizant-agenticweb.devpost.com/rules) y el
-[cronograma](https://cognizant-agenticweb.devpost.com/details/dates) en el navegador:
-
-- [ ] Países excluidos (la convocatoria solo dice "excluding standard exceptions")
-- [ ] Tamaño máximo del equipo y número de entregas por persona
-- [ ] Si se aceptan proyectos empezados antes del concurso
-- [ ] Qué licencia abierta se exige
-- [ ] Peso de los criterios y desempates
-- [ ] Fechas de evaluación y de anuncio
-- [ ] Impuestos y forma de pago
-- [ ] Quién puede ganar el premio *Employee*
+- Las reglas piden cumplir la especificación publicada "al inicio" del periodo; los organizadores
+  aclararon que valen los perfiles 0.2 y 0.3, que técnicamente son iguales.
+- La convocatoria dice que el video **debe** tener a la persona explicando, no generado por IA; las
+  reglas dicen "debería". Hay que cumplir la versión estricta.
+- worldwideagenticweb.org habla de $13,000 y de anunciar ganadores en Davos; las reglas, de $10,000 en
+  efectivo más créditos y del 19 de enero. Mandan las reglas.
