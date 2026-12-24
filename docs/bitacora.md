@@ -19,6 +19,13 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 
 ## Entradas
 
+### 2026-12-24 (forma de trabajo)
+
+**Decidido**
+
+- Ideas y notas se guardan directo en `main`. Para código, borrar o publicar, se pregunta antes.
+- Las reglas viven en `CLAUDE.md`, para que cualquier sesión nueva trabaje igual.
+
 ### 2026-12-24 (tarea 001)
 
 **Hecho**

@@ -59,18 +59,6 @@ Issues abiertos al 24 dic 2026 que podrían volverse un aporte reutilizable:
 - Soporte opcional de WebMCP ([17](https://github.com/cognizant-ai-labs/agentic-web/issues/17)).
 - Ganchos para revisar redes y acciones de sitios aliados ([32](https://github.com/cognizant-ai-labs/agentic-web/issues/32)).
 
-## Plantilla
+## Ideas en trabajo
 
-```text
-Nombre:
-Persona exacta que lo usa:
-Qué hace hoy y qué le duele:
-Qué hace el sitio:
-Qué otros sitios participan y qué aporta cada uno:
-Datos reales (fuente y permiso):
-Qué decide el código y qué el modelo:
-Escena de 20 segundos para el video:
-Proyectos parecidos en la lista:
-Puntaje (implementación / diseño / impacto / originalidad):
-Primer riesgo a probar:
-```
+Cada idea tiene su archivo en [ideas/](ideas/README.md), con la plantilla.
