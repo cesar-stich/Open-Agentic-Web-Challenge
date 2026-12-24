@@ -28,10 +28,11 @@ Respuestas de mantenedores en las [Discussions](https://github.com/cognizant-ai-
 - El sitio puede pagar el modelo con su propio router, sin pedir clave al visitante ([191](https://github.com/cognizant-ai-labs/agentic-web/discussions/191)).
 - `check_site.mjs` es el script que se usará en la etapa 1 ([270](https://github.com/cognizant-ai-labs/agentic-web/discussions/270)).
 
-Sin respuesta oficial al 24 dic: si vale una demo **sin modelo de IA**
-([221](https://github.com/cognizant-ai-labs/agentic-web/discussions/221)) y si buscar en un catálogo
-local cuenta como interacción entre agentes ([272](https://github.com/cognizant-ai-labs/agentic-web/discussions/272)).
-No conviene apostar por ninguna de las dos.
+De los [avisos de Devpost](https://cognizant-agenticweb.devpost.com/updates): vale una demo **sin modelo de IA** si un script ejecuta las
+instrucciones de la red y el visitante puede poner su clave ([17 dic](https://cognizant-agenticweb.devpost.com/updates/48335-office-hour-dec-17-summary-faq)).
+
+Sin respuesta oficial al 24 dic: si buscar en un catálogo local cuenta como interacción entre agentes
+([272](https://github.com/cognizant-ai-labs/agentic-web/discussions/272)). No conviene apostar por eso.
 
 ## Tecnologías (todas opcionales salvo el repo oficial)
 
@@ -56,7 +57,7 @@ Puerta de entrada única a muchos modelos, compatible con el formato de OpenAI.
 
 - URL: `https://api.otari.ai/api/v1` (cuentas de Europa: `https://eu.api.otari.ai/api/v1`). Claves `otk_...`.
 - Modelo recomendado por el repo oficial: `alibaba/qwen3.8-flash`. Otros fallan siempre.
-- Los primeros 100 registrados en el hackathon recibían créditos gratis. ⚠️ No sabemos si quedan.
+- Los créditos gratis para participantes [se agotaron](https://cognizant-agenticweb.devpost.com/updates/48335-office-hour-dec-17-summary-faq). Puede haber otra ronda; se avisaría en Devpost.
 - Se paga por uso, con 4.5% de comisión en recargas. También se puede autoalojar gratis.
 - Si se usa, la entrega pide el correo de la cuenta y un comentario sobre un problema encontrado.
 - [Docs](https://docs.otari.ai/getting-started/quickstart), [código](https://github.com/mozilla-ai/otari).
@@ -104,5 +105,5 @@ comprador nunca llega al vendedor. Buena referencia de cómo poner las reglas cr
 ## Dónde pedir ayuda
 
 - [Issues](https://github.com/cognizant-ai-labs/agentic-web/issues) y [Discussions](https://github.com/cognizant-ai-labs/agentic-web/discussions) del repo oficial
-- [Slack del concurso](https://join.slack.com/t/openagenticwe-llj6028/shared_invite/zt-4gfqlwz2t-FTCfpZ8zWlbPGCLxDZ9rIQ)
+- [Slack del concurso](https://join.slack.com/t/openagenticwe-llj6028/shared_invite/zt-4krq9h2rb-WGGziejcEKUpmXC_sMg8bw)
 - Otari: canal `#otari-ai` del [Discord de Mozilla](https://discord.gg/AzMfpN3VNS)

@@ -145,7 +145,7 @@ Indonesia, India, Kenia), un camino que podría servir con un problema peruano b
 - [ ] Todo en inglés o con traducción al inglés
 - [ ] Descripción de funciones y características
 - [ ] Video de menos de 2 minutos, público en YouTube, con el proyecto corriendo en el navegador y
-      **una persona del equipo explicando (no voz de IA)**, sin marcas ni música de terceros sin permiso
+      **una persona del equipo explicando** (mejor con voz propia, ver [dudas](#8-dudas-abiertas)), sin marcas ni música de terceros sin permiso
 - [ ] Una o más capturas de pantalla
 - [ ] Si se usa Otari: correo de la cuenta, un problema encontrado y cómo mejorarlo
 - [ ] Opcional: herramientas compartidas con la comunidad
@@ -193,7 +193,8 @@ Camino sugerido:
 4. Agentificarla con el [skill oficial](../vendor/agentic-web/skills/agentify-website/SKILL.md).
 5. Publicarla temprano y pasar el verificador.
 6. Conectarla con un segundo sitio.
-7. Decidir quién paga el modelo. Con BYOK, un juez sin clave no puede chatear. Con
+7. Decidir quién paga el modelo. Los jueces traen su propia clave y
+   [vale una demo sin clave](https://cognizant-agenticweb.devpost.com/updates/48335-office-hour-dec-17-summary-faq). Con
    [un proxy propio](../vendor/agentic-web/skills/agentify-website/references/bundle_and_hosting.md#paying-for-visitors-model-calls)
    y límite de gasto, prueba al instante.
 8. Pulir el diseño, grabar el video en inglés o con traducción, y entregar antes del último día.
@@ -202,7 +203,8 @@ Camino sugerido:
 
 - Las reglas piden cumplir la especificación publicada "al inicio" del periodo; los organizadores
   aclararon que valen los perfiles 0.2 y 0.3, que técnicamente son iguales.
-- La convocatoria dice que el video **debe** tener a la persona explicando, no generado por IA; las
-  reglas dicen "debería". Hay que cumplir la versión estricta.
-- worldwideagenticweb.org habla de $13,000 y de anunciar ganadores en Davos; las reglas, de $10,000 en
-  efectivo más créditos y del 19 de enero. Mandan las reglas.
+- La portada de Devpost dice que el video **debe** tener a la persona explicando, no generado por IA; las
+  reglas dicen "debería", y las [preguntas del 17 dic](https://cognizant-agenticweb.devpost.com/updates/48335-office-hour-dec-17-summary-faq)
+  permiten voz y doblaje con IA. Lo seguro es narrar con voz propia.
+- Los $13,000 que se anuncian incluyen los créditos de Otari (efectivo: $10,000). El anuncio público
+  sería hacia el 20 de enero, por confirmar; las reglas dicen 19.

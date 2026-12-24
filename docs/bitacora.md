@@ -13,12 +13,23 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 
 ## Pendiente
 
-- [ ] Activar Chrome en Claude Code (`/chrome`, "Turn on by default") y comprobarlo
-- [ ] Hacer la [tarea 001](tareas/001-revisar-devpost.md): revisar Devpost
+- [ ] Registrarse en Devpost (botón "Join hackathon")
 - [ ] Cambiar la rama principal a `main` en los ajustes de GitHub
 - [ ] Elegir la idea
 
 ## Entradas
+
+### 2026-12-24 (tarea 001)
+
+**Hecho**
+
+- [Tarea 001](tareas/001-revisar-devpost.md) terminada. Claude en Chrome funciona en la laptop.
+- Sin registro todavía. Reglas y fechas de cierre sin cambios. No quedan créditos de Otari.
+- Se actualizaron la guía y los recursos con las respuestas de los organizadores.
+
+**A tener en cuenta al elegir la idea**
+
+- Vale una demo sin clave (con un script como modelo), agrupan las entregas por caso de uso y valoran la seguridad.
 
 ### 2026-12-24
 
