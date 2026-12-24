@@ -11,7 +11,7 @@ de ese día (299 filas, leídas todas), los archivos públicos de cada sitio, b�
 - Lo poco usado: una **pantalla compartida** donde persona y agente trabajan sobre lo mismo. Es lo que más se repite
   entre los ganadores de un concurso parecido.
 - Sigue sin aparecer ningún proyecto de Perú. Con las palabras buscadas, de Latinoamérica solo salió Prazo Certo (Brasil).
-- Recomendación: la idea A, **organizar una pollada solidaria**.
+- Se recomendó la pollada y se descartó el mismo día. Las ideas vigentes están en [ideas/](ideas/README.md).
 
 ## 1. Qué están haciendo los demás
 
@@ -158,7 +158,7 @@ Probado desde la nube el 24 dic 2026.
 
 Puntaje de 1 a 5, a criterio nuestro: implementación / diseño / impacto / originalidad.
 
-### A. Pollada: organiza tu actividad solidaria (recomendada) · 4 / 5 / 4 / 5
+### A. Pollada: organiza tu actividad solidaria (descartada) · 4 / 5 / 4 / 5
 
 - **Quién:** la familia o los vecinos que juntan plata para una operación o un tratamiento.
 - **Hoy:** cotizan por WhatsApp, calculan a ojo y llevan las tarjetas en un cuaderno.

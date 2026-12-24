@@ -8,7 +8,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Estado actual
 
 - **Cierre del concurso:** 11 ene 2027, 11:00 am hora de Perú.
-- **Idea:** sin elegir. Recomendada: la pollada solidaria. Ver la [investigación](investigacion.md).
+- **Idea:** sin elegir, entre quechua (001) y fondos colectivos (002). Ver [ideas](ideas/README.md).
 - **Sitio:** sin empezar.
 
 ## Pendiente
@@ -35,7 +35,15 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 
 **Falta**
 
-- Que el usuario elija entre las cuatro ideas. Si es la pollada, hablar con dos personas que hayan organizado una.
+- Que el usuario elija la idea.
+
+### 2026-12-24 (ideas)
+
+**Decidido**
+
+- Fuera la pollada (banal) y los reclamos (genérica). Locales queda en pausa por falta de datos.
+- Siguen dos: [001 quechua](ideas/001-acompanante-quechua.md) y [002 fondos colectivos](ideas/002-antes-de-firmar-fondo-colectivo.md).
+- El quechua solo va si alguien que lo hable revisa y graba las frases.
 
 ### 2026-12-24 (plantilla)
 
