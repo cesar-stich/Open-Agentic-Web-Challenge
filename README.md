@@ -9,7 +9,7 @@ conectarse con los agentes de otros sitios.
 ## Por dónde empezar
 
 1. [Guía del concurso, en simple](docs/guia-del-concurso.md): qué es, reglas clave, cómo se evalúa y qué se entrega.
-2. [Banco de ideas](docs/ideas.md): qué está saturado, cómo filtrar ideas y semillas para discutir.
+2. [Investigación](docs/investigacion.md) (competidores, funciones, ideas con puntaje) y [banco de ideas](docs/ideas.md).
 3. [Recursos](docs/recursos.md): qué hay en cada enlace, aclaraciones de los organizadores y tecnologías.
 4. [Paper de NandaIndex](docs/paper-nandaindex.md): resumen en español.
 5. [Cómo trabajamos](docs/como-trabajamos.md), [bitácora](docs/bitacora.md) y [tareas](docs/tareas/README.md).

@@ -8,7 +8,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Estado actual
 
 - **Cierre del concurso:** 11 ene 2027, 11:00 am hora de Perú.
-- **Idea:** sin elegir. Candidatas y filtro en [ideas.md](ideas.md).
+- **Idea:** sin elegir. Recomendada: la pollada solidaria. Ver la [investigación](investigacion.md).
 - **Sitio:** sin empezar.
 
 ## Pendiente
@@ -18,8 +18,24 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - [ ] Probar `abrir-claude.bat` y los comandos en la laptop
 - [x] Hacer la [tarea 002](tareas/002-ver-otros-proyectos.md): ver otros proyectos
 - [ ] Elegir la idea
+- [ ] Hacer la [tarea 003](tareas/003-videos-ganadores.md): videos ganadores y avisos de Devpost
 
 ## Entradas
+
+### 2026-12-24 (investigación)
+
+**Hecho**
+
+- [Investigación](investigacion.md) de nueve puntos: 299 sitios leídos, 16 vistos en pantalla, ganadores de dos concursos parecidos, problemas y datos de Perú.
+
+**A tener en cuenta al elegir la idea**
+
+- Permisos, "el código decide" y sitios que se llaman ya no distinguen. Lo poco usado es una pantalla compartida entre persona y agente.
+- Puestos de mercado queda como tema saturado, y el issue 384 ya tiene arreglo propuesto.
+
+**Falta**
+
+- Que el usuario elija entre las cuatro ideas. Si es la pollada, hablar con dos personas que hayan organizado una.
 
 ### 2026-12-24 (plantilla)
 

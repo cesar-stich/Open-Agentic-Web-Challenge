@@ -2,6 +2,9 @@
 
 Para generar, filtrar y guardar ideas. Las reglas de fondo están en la [guía](guia-del-concurso.md).
 
+**Lo más reciente está en la [investigación](investigacion.md)** (24 dic 2026): temas llenos, funciones que podemos aprovechar y cuatro ideas con
+puntaje. Donde no coincida con las semillas de abajo, vale la investigación.
+
 ## Lo que piden los organizadores
 
 - Un sitio que reserve, compare o negocie por ti hablando con otros sitios.
@@ -42,7 +45,7 @@ Hipótesis para discutir, **sin validar**: falta confirmar el problema con usuar
 
 | Idea | Público | Por qué necesita varios sitios | Primer riesgo a revisar |
 | --- | --- | --- | --- |
-| Puestos de mercado que publican su propio agente, y un comprador que arma la canasta entre varios | Bodegas y familias | Cada puesto es un sitio con su stock y precio | ¿Quién carga los precios? |
+| (Saturada, ver investigación) Puestos de mercado que publican su propio agente, y un comprador que arma la canasta entre varios | Bodegas y familias | Cada puesto es un sitio con su stock y precio | ¿Quién carga los precios? |
 | Agente para un negocio que solo tiene WhatsApp o Facebook, visible para otros agentes sin dominio propio | Microempresas | Otros agentes lo descubren y consultan | Diferenciarse de los "agentificadores" ya listados |
 | Trámites: qué documento falta, en qué orden y en qué entidad | Quien hace un trámite por primera vez | Cada entidad responde por su parte | Fuentes oficiales y vigencia |
 | Laboratorios de universidades que comparten equipos y horarios | Tesistas | Cada laboratorio controla su agenda | Ya existe LabCommons |
@@ -54,7 +57,7 @@ Hipótesis para discutir, **sin validar**: falta confirmar el problema con usuar
 Issues abiertos al 24 dic 2026 que podrían volverse un aporte reutilizable:
 
 - Accesibilidad del chat: teclado, foco y lectores de pantalla ([135](https://github.com/cognizant-ai-labs/agentic-web/issues/135)).
-- La tarjeta de consentimiento corta el mensaje a 140 caracteres sin avisar ([384](https://github.com/cognizant-ai-labs/agentic-web/issues/384)).
+- ~~La tarjeta de consentimiento corta el mensaje a 140 caracteres sin avisar ([384](https://github.com/cognizant-ai-labs/agentic-web/issues/384)).~~ Ya tiene arreglo propuesto (PR 385).
 - Encontrar el manifest desde el HTML con `rel="agent-manifest"` ([42](https://github.com/cognizant-ai-labs/agentic-web/issues/42)).
 - Soporte opcional de WebMCP ([17](https://github.com/cognizant-ai-labs/agentic-web/issues/17)).
 - Ganchos para revisar redes y acciones de sitios aliados ([32](https://github.com/cognizant-ai-labs/agentic-web/issues/32)).
