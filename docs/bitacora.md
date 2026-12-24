@@ -21,6 +21,17 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 
 ## Entradas
 
+### 2026-12-24 (tarea 002)
+
+**Hecho**
+
+- [Tarea 002](tareas/002-ver-otros-proyectos.md) terminada: vistos Lantern Lane, Second Helping y Overlap.
+- Solo Overlap muestra la conversación entre sitios sin clave (demo con guion).
+
+**A tener en cuenta al elegir la idea**
+
+- Demo sin clave que muestre a los sitios hablando, primera pantalla simple y tarjeta de permiso legible.
+
 ### 2026-12-24 (forma de trabajo)
 
 **Decidido**
