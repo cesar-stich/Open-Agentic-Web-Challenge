@@ -12,6 +12,7 @@ conectarse con los agentes de otros sitios.
 2. [Banco de ideas](docs/ideas.md): qué está saturado, cómo filtrar ideas y semillas para discutir.
 3. [Recursos](docs/recursos.md): qué hay en cada enlace, aclaraciones de los organizadores y tecnologías.
 4. [Paper de NandaIndex](docs/paper-nandaindex.md): resumen en español.
+5. [Cómo trabajamos](docs/como-trabajamos.md), [bitácora](docs/bitacora.md) y [tareas](docs/tareas/README.md).
 
 Textos originales en inglés: [reglas oficiales](docs/reglas-oficiales.md),
 [convocatoria](docs/convocatoria-devpost.md), [recursos y FAQ](docs/recursos-devpost.md).

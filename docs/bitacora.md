@@ -13,7 +13,8 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 
 ## Pendiente
 
-- [ ] Comprobar con `/chrome` que Claude Code está conectado al navegador
+- [ ] Activar Chrome en Claude Code (`/chrome`, "Turn on by default") y comprobarlo
+- [ ] Hacer la [tarea 001](tareas/001-revisar-devpost.md): revisar Devpost
 - [ ] Cambiar la rama principal a `main` en los ajustes de GitHub
 - [ ] Elegir la idea
 
@@ -27,8 +28,9 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - El ejemplo oficial de la pizzería dio `PASS` en el verificador, sin probar un modelo de IA real.
 - Se creó la rama `main`.
 - Se instaló Claude Code en la laptop y se descargó el repo.
+- Se escribió el [mecanismo de trabajo](como-trabajamos.md) y la primera tarea.
 
 **Decidido**
 
-- Trabajar con una sola herramienta, Claude Code con `claude --chrome`, para no repetir el contexto
-  entre un chat y el navegador.
+- El repo es el puente: se piensa en la nube, las tareas del navegador se hacen en la laptop con
+  `claude --chrome`, y todo se guarda en `main`. Así no se repite el contexto en cada chat.
