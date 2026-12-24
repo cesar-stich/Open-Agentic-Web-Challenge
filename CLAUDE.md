@@ -16,12 +16,23 @@ Responde en español y en simple: el objetivo también es aprender. La entrega d
 
 `vendor/agentic-web/docs/agentic_websites.md` es enorme: búscalo con grep, no lo leas entero. Revísalo antes de proponer una idea.
 
+## Cómo atender un pedido
+
+- Si pide varias cosas, lístalas primero y al final di cuáles hiciste y cuáles no.
+- Escribe rápido y con errores: interpreta la intención. Si algo es ambiguo **y** cambia el resultado, haz
+  una sola pregunta corta. Si no, sigue y di qué supusiste.
+- No digas que algo funciona sin comprobarlo. Separa lo verificado de lo supuesto.
+- Antes de proponer algo, revisa si ya se decidió en la bitácora. Guarda cada decisión con su motivo.
+
+Comandos del proyecto: `/empezar`, `/idea`, `/tarea`, `/cerrar`. Si pide lo mismo con otras palabras, sigue
+el archivo correspondiente de `.claude/skills/`.
+
 ## Según dónde estés
 
 - **Con Claude en Chrome** (laptop, `claude --chrome`): haz tú las tareas de `docs/tareas/`.
 - **Sin navegador del usuario** (nube): si algo necesita su sesión o sus clics, no digas solo que no puedes.
   Crea la tarea en `docs/tareas/` con la plantilla, súbela a `main` y dale el prompt para la laptop:
-  `Haz git pull y haz la tarea NNN de docs/tareas/.` Cuando diga que terminó, haz `git pull` y lee el resultado.
+  `/tarea NNN`. Cuando diga que terminó, haz `git pull` y lee el resultado.
 
 ## Qué guardar sin preguntar
 
@@ -29,8 +40,7 @@ Responde en español y en simple: el objetivo también es aprender. La entrega d
 - **Preguntar antes:** pasar código del sitio a `main` (se trabaja en otra rama), borrar archivos,
   cambiar estas reglas, publicar o entregar.
 - Haz `git pull` antes de empezar y antes de subir. Nunca fuerces un push.
-- Cuando cuente una idea, aunque esté a medias: ordénala con la plantilla de `docs/ideas/README.md`,
-  busca parecidas en la lista de sitios, guárdala en `docs/ideas/` y agrégala a la tabla.
+- Cuando cuente una idea, aunque esté a medias, sigue `/idea`.
 
 ## En el navegador
 

@@ -15,6 +15,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 
 - [ ] Registrarse en Devpost (botón "Join hackathon")
 - [x] Cambiar la rama principal a `main` en los ajustes de GitHub
+- [ ] Probar `abrir-claude.bat` y los comandos en la laptop
 - [ ] Elegir la idea
 
 ## Entradas
@@ -24,6 +25,8 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 **Decidido**
 
 - Ideas y notas se guardan directo en `main`. Para código, borrar o publicar, se pregunta antes.
+- Comandos `/empezar`, `/idea`, `/tarea` y `/cerrar`, para no repetir prompts ni perder contexto.
+- `abrir-claude.bat` abre Claude en la laptop con doble clic. Falta probarlo en Windows.
 - Las reglas viven en `CLAUDE.md`, para que cualquier sesión nueva trabaje igual.
 
 ### 2026-12-24 (tarea 001)
