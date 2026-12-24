@@ -16,6 +16,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - [ ] Registrarse en Devpost (botón "Join hackathon")
 - [x] Cambiar la rama principal a `main` en los ajustes de GitHub
 - [ ] Probar `abrir-claude.bat` y los comandos en la laptop
+- [ ] Hacer la [tarea 002](tareas/002-ver-otros-proyectos.md): ver otros proyectos
 - [ ] Elegir la idea
 
 ## Entradas
