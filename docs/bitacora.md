@@ -14,7 +14,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Pendiente
 
 - [ ] Registrarse en Devpost (botón "Join hackathon")
-- [ ] Cambiar la rama principal a `main` en los ajustes de GitHub
+- [x] Cambiar la rama principal a `main` en los ajustes de GitHub
 - [ ] Elegir la idea
 
 ## Entradas
