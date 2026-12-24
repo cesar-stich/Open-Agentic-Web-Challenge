@@ -8,7 +8,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Estado actual
 
 - **Cierre del concurso:** 11 ene 2027, 11:00 am hora de Perú.
-- **Idea:** sin elegir, entre quechua (001) y fondos colectivos (002). Ver [ideas](ideas/README.md).
+- **Idea:** sin elegir, entre cuatro. Recomendada: antes de firmar en cuotas (002). Ver [ideas](ideas/README.md).
 - **Sitio:** sin empezar.
 
 ## Pendiente
@@ -21,6 +21,17 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - [ ] Hacer la [tarea 003](tareas/003-videos-ganadores.md): videos ganadores y avisos de Devpost
 
 ## Entradas
+
+### 2026-12-24 (más ideas)
+
+**Hecho**
+
+- La 002 pasó de carros a todo lo que se compra en cuotas, porque el usuario notó que con celulares pasa lo mismo y la mayoría no lo entiende.
+- Dos ideas nuevas: [003 me robaron el celular](ideas/003-me-robaron-el-celular.md) y [004 visita tranquila](ideas/004-visita-tranquila.md).
+
+**Falta**
+
+- Que el usuario elija. Si es la 002, conseguir una hoja resumen real de un celular en cuotas.
 
 ### 2026-12-24 (investigación)
 
@@ -42,7 +53,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 **Decidido**
 
 - Fuera la pollada (banal) y los reclamos (genérica). Locales queda en pausa por falta de datos.
-- Siguen dos: [001 quechua](ideas/001-acompanante-quechua.md) y [002 fondos colectivos](ideas/002-antes-de-firmar-fondo-colectivo.md).
+- Siguen dos: [001 quechua](ideas/001-acompanante-quechua.md) y [002 fondos colectivos, ahora en cuotas](ideas/002-antes-de-firmar-en-cuotas.md).
 - El quechua solo va si alguien que lo hable revisa y graba las frases.
 
 ### 2026-12-24 (plantilla)

@@ -1,9 +1,42 @@
-# 002: antes de firmar por un carro (fondos colectivos)
+# 002: antes de firmar en cuotas (celular, carro)
 
 > "Puede ser un agente que ayude a comprar carro o te cotice. No sé si has escuchado de Maquimás: hacen cotizaciones de carros a largo plazo.
 > También tener acceso a información de ventas, o incluso legal, para ver los contratos."
 
-**Estado:** en revisión (recomendada)
+> "Eso de los carros también hay para sacar celulares y ese tipo de servicios. Ahí sí sirve el agente, porque la mayoría no lo entiende."
+
+**Estado:** en revisión (recomendada). Empezó solo con carros y se amplió el 24 de diciembre.
+
+## La idea ampliada
+
+Cada venta en cuotas se explica distinto, y por eso no se pueden comparar. El sitio las pasa todas a **las mismas tres preguntas**:
+
+1. ¿Cuánto pago de más?
+2. ¿Desde cuándo es mío?
+3. ¿Qué pierdo si en el mes N ya no puedo pagar?
+
+La tercera es la que casi nadie te dice. Se ve moviendo una barra con los meses.
+
+| Caso | Qué suele no entenderse | Fuente |
+| --- | --- | --- |
+| Celular en cuotas | Mientras pagas, el equipo sigue siendo de la empresa, y te lo puede bloquear a distancia si no pagas una cuota | [Claro Perú](https://www.claro.com.pe/funcionalidad-de-bloqueo-de-equipos/) |
+| Préstamo rápido | S/ 1,000 se vuelven S/ 1,465 en 5 quincenas (costo anual publicado: 2,351%) | [Ejemplo de la propia empresa, feb. 2025](https://apurata.com/) |
+| Carro por fondo colectivo | No es préstamo: sale por sorteo o remate | Ver abajo |
+
+- Solo [el 22% de los peruanos puede calcular una tasa de interés simple](https://www.infobae.com/peru/2026/10/06/ocho-de-cada-diez-peruanos-no-saben-calcular-una-tasa-de-interes-que-se-usa-en-tarjetas-prestamos-y-mas/), según un estudio presentado con la SBS.
+- El tope de interés para créditos de consumo es [114.68% anual](https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/resultados/PD38590DD/html) (BCRP, desde noviembre de 2026). Supuesto por confirmar: el costo total puede pasar ese número porque también suma comisiones.
+
+**Para qué sirve el agente, y no solo una calculadora:** lee el anuncio, el chat o el contrato que pegues; nota qué dato falta; se lo pregunta al sitio del vendedor; y pide otra oferta a otro sitio en los mismos términos. El código hace las cuentas.
+
+**Alcance sugerido:** celular primero (todos tienen uno y se entiende en cualquier país) y carro como segundo caso. El préstamo rápido solo como comparación.
+
+**Ojo con el parecido:** Pinjam Aman ya revisa ofertas de préstamos en Indonesia, y Soi contratos de trabajo. Lo nuestro es comprar cosas en cuotas y ver qué pasa si dejas de pagar. En la lista no hay ninguno de compras en cuotas.
+
+**Puntaje de la versión ampliada:** 4 / 5 / 5 / 4.
+
+**Primer riesgo a probar:** conseguir una hoja resumen real de un celular en cuotas y una cotización de fondo colectivo.
+
+## Detalle del caso carro
 
 **Nombre:** falta definir.
 
@@ -43,7 +76,7 @@ Entrega una hoja con las preguntas que debes hacer antes de firmar.
 
 **Por qué lo entendería un jurado extranjero:** en Brasil es el *consórcio* y en India los *chit funds*. (De conocimiento general, falta poner fuentes.)
 
-**Puntaje:** 5 / 5 / 4 / 5.
+**Puntaje de este caso solo:** 5 / 5 / 4 / 5.
 
 **Primer riesgo a probar:** conseguir una cotización real completa, para que las cuentas salgan de números verdaderos.
 
