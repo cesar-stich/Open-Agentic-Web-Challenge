@@ -8,7 +8,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Estado actual
 
 - **Cierre del concurso:** 11 ene 2027, 11:00 am hora de Perú.
-- **Idea:** sin elegir, entre cuatro. Recomendada: antes de firmar en cuotas (002). Ver [ideas](ideas/README.md).
+- **Idea:** sin elegir, entre cinco. Recomendada: cuando muere un familiar (005). Ver [ideas](ideas/README.md).
 - **Sitio:** sin empezar.
 
 ## Pendiente
@@ -21,6 +21,21 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - [ ] Hacer la [tarea 003](tareas/003-videos-ganadores.md): videos ganadores y avisos de Devpost
 
 ## Entradas
+
+### 2026-12-24 (problemas inusuales)
+
+**Hecho**
+
+- Leídas las 294 descripciones de la lista para ver [qué problemas raros se atacan y cuáles nadie toca](investigacion.md#problemas-inusuales-quién-los-ataca-y-qué-nadie-toca).
+- Nueva idea [005 cuando muere un familiar](ideas/005-cuando-muere-un-familiar.md), ahora la recomendada.
+
+**Corregido**
+
+- La 002 (cuotas) baja en originalidad: hay al menos siete proyectos con el formato "revisa antes de firmar o pagar".
+
+**Falta**
+
+- Que el usuario elija.
 
 ### 2026-12-24 (más ideas)
 

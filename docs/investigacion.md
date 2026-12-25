@@ -196,3 +196,23 @@ Puntaje de 1 a 5, a criterio nuestro: implementación / diseño / impacto / orig
 - Quién va ganando: no hay puntajes públicos.
 - Quienes no están en la lista ni tienen un repo que lo mencione.
 - No revisamos el código completo de los repositorios: leímos sus archivos de agentes publicados y probamos páginas.
+
+## Problemas inusuales: quién los ataca y qué nadie toca
+
+Leí las descripciones de los 294 sitios de la lista el 24 de diciembre (hora de Perú). No revisé su código.
+
+| Proyecto | Problema poco común |
+| --- | --- |
+| [Like Her](https://hk-cognizant-agenticweb.fly.dev/lh/) | ¿La medicina que le dan a mi abuela se probó en gente como ella? |
+| [Al límite](https://al-limite-agent.vercel.app/) | Contratos públicos de España que se amontonan justo bajo el límite legal |
+| [Svitlo Planner](https://kolesnichenko575-boop.github.io/svitlo-planner/) | Organizar la casa con los cortes de luz de Ucrania |
+| [Reading Desk](https://changgi.github.io/reading-desk/) | Letras que faltan en documentos históricos coreanos |
+| [Broomwagon](https://broomwagon.pages.dev/) | Cuánto puedes bajar el ritmo antes de que te saquen de una carrera |
+| [Second Helping](https://second-helping-delta.vercel.app/) | Llevar la comida que sobró hoy a un comedor |
+| [Recalled?](https://chen931222.github.io/recalled/) | Cosas de bebé de segunda mano retiradas por peligrosas |
+
+**Qué tienen en común:** una persona exacta, un momento exacto, una sola pregunta y datos o reglas reales de su país.
+
+**Sin ningún proyecto en la lista** (búsqueda por palabras en las descripciones): fallecimientos, autismo y demencia, personas sordas, embarazo, salir de la cárcel, pensión de alimentos, trabajadoras del hogar, lenguas indígenas, vendedores ambulantes, falta de agua y personas desaparecidas.
+
+**En otros concursos** ([HackWinners](https://hackwinners.pages.dev/en/)): Alyosha ayuda a quienes salen de la cárcel y ganó el primer premio escolar de USAII 2026. Quipu avisa de desastres a municipalidades del Perú y ganó un primer premio en AI Dev Days.

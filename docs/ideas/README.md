@@ -7,11 +7,12 @@ Estados: **nueva**, **en revisión**, **elegida**, **descartada**.
 | N.º | Idea | Estado |
 | --- | --- | --- |
 | [001](001-acompanante-quechua.md) | Acompañante en quechua para la posta | en revisión |
-| [002](002-antes-de-firmar-en-cuotas.md) | Antes de firmar en cuotas (celular, carro) | en revisión, recomendada |
+| [002](002-antes-de-firmar-en-cuotas.md) | Antes de firmar en cuotas (celular, carro) | en revisión |
 | [003](003-me-robaron-el-celular.md) | Me robaron el celular | nueva |
 | [004](004-visita-tranquila.md) | Visita tranquila (niños con autismo) | nueva |
 | - | ¿Este celular usado está limpio? | en reserva: chica para un proyecto entero, puede ser parte de la 002 |
 | - | Entender el recibo de luz | en reserva: cerca de TariffLedger y HelioDesk |
+| [005](005-cuando-muere-un-familiar.md) | Cuando muere un familiar | en revisión, recomendada |
 | - | Pollada solidaria | descartada: al usuario le parece banal y no le entusiasma |
 | - | Reclamar a bancos y telefónicas | descartada: muy genérica |
 | - | Antes de alquilar tu local | en pausa: gusta como orientación o inventario de locales, pero no hay datos de locales ni de zonificación |

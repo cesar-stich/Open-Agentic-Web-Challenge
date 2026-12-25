@@ -5,7 +5,7 @@
 
 > "Eso de los carros también hay para sacar celulares y ese tipo de servicios. Ahí sí sirve el agente, porque la mayoría no lo entiende."
 
-**Estado:** en revisión (recomendada). Empezó solo con carros y se amplió el 24 de diciembre.
+**Estado:** en revisión. Empezó solo con carros y se amplió el 24 de diciembre.
 
 ## La idea ampliada
 
@@ -32,7 +32,9 @@ La tercera es la que casi nadie te dice. Se ve moviendo una barra con los meses.
 
 **Ojo con el parecido:** Pinjam Aman ya revisa ofertas de préstamos en Indonesia, y Soi contratos de trabajo. Lo nuestro es comprar cosas en cuotas y ver qué pasa si dejas de pagar. En la lista no hay ninguno de compras en cuotas.
 
-**Puntaje de la versión ampliada:** 4 / 5 / 5 / 4.
+**Corrección del 24 de diciembre:** el tema es nuevo en la lista, pero el formato "revisa antes de firmar o pagar" ya está muy usado: Soi, Jeonse Guard, RERA Saathi, Pinjam Aman, ContractLens, Nijama y Plainly. Por eso la originalidad baja de 4 a 3.
+
+**Puntaje de la versión ampliada:** 4 / 5 / 5 / 3.
 
 **Primer riesgo a probar:** conseguir una hoja resumen real de un celular en cuotas y una cotización de fondo colectivo.
 
