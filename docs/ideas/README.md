@@ -17,7 +17,8 @@ Estados: **nueva**, **en revisión**, **elegida**, **descartada**.
 | [007](007-mueble-a-medida.md) | El taller que diseña contigo (muebles a medida) | en revisión; se parece a armar una PC con piezas en stock |
 | [008](008-chaski.md) | Chaski: comunidades de un río que se avisan del huaico | en revisión; gusta, pero WhatsApp alcanza y supone vecinos organizados |
 | [009](009-sin-adelanto.md) | El trato entre dos que no confían (dueña y maestro de obra) | descartada: no justifica una página, se arregla hablando |
-| [010](010-que-cocino-hoy.md) | ¿Qué cocino hoy? (minimarket de barrio) | en revisión, recomendada |
+| [010](010-que-cocino-hoy.md) | ¿Qué cocino hoy? (minimarket de barrio) | descartada: genérica, Walmart e Instacart ya arman menús |
+| [011](011-la-tienda-que-te-dice-que-no.md) | La tienda que te dice "no lo compres" | en revisión, recomendada |
 | - | Junta entre amigos: cada uno dice en privado cuándo necesita la plata y el código arma los turnos | nueva |
 | - | Trabajo del hogar: trabajadora y empleador, cada uno con su agente, y el código no deja bajar de lo legal | nueva |
 | - | Pollada solidaria | descartada: al usuario le parece banal y no le entusiasma |

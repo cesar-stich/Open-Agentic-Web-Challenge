@@ -1,6 +1,6 @@
 # 010: ¿qué cocino hoy?
 
-**Estado:** en revisión (recomendada).
+**Estado:** descartada el 26 de diciembre. Motivo: genérica. Los asistentes de [Walmart e Instacart](https://recipyapp.com/blog/grocer-ai-recipe-apps-2026) ya arman menús.
 
 **Nombre:** falta definir.
 
