@@ -8,7 +8,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Estado actual
 
 - **Cierre del concurso:** 11 ene 2027, 11:00 am hora de Perú.
-- **Idea:** sin elegir, entre cinco. Recomendada: cuando muere un familiar (005). Ver [ideas](ideas/README.md).
+- **Idea:** sin elegir, entre cinco. Recomendada: cuotas, con vendedor contra defensor (002). Ver [ideas](ideas/README.md).
 - **Sitio:** sin empezar.
 
 ## Pendiente
@@ -21,6 +21,12 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - [ ] Hacer la [tarea 003](tareas/003-videos-ganadores.md): videos ganadores y avisos de Devpost
 
 ## Entradas
+
+### 2026-12-26
+
+- **Filtro nuevo del usuario:** atacar el desconocimiento de la gente, nada de apps de venta, y que Claude solo no lo resuelva.
+- Vuelve a recomendarse la [002](ideas/002-antes-de-firmar-en-cuotas.md), con un giro: el agente del vendedor contra el tuyo.
+- Falta que el usuario lo apruebe y armar un prototipo de una escena.
 
 ### 2026-12-24 (problemas inusuales)
 

@@ -7,6 +7,18 @@
 
 **Estado:** en revisión. Empezó solo con carros y se amplió el 24 de diciembre.
 
+## Giro propuesto el 26 de diciembre: el vendedor contra tu defensor
+
+Motivo: el usuario no quiere algo que Claude solo ya resuelva, y esta es la idea que ve más novedosa.
+
+- El vendedor tiene su agente en su propia página, y quiere que firmes. Tu agente está de tu lado.
+- Cada promesa del vendedor queda anotada y se compara con la cláusula del contrato: coincide, se contradice o no aparece.
+- El código calcula la plata y mueve la línea de tiempo.
+- Ejemplo: "en 3 meses tienes tu carro" contra "se entrega por sorteo o remate".
+- La empresa, el contrato y el vendedor del demo son inventados.
+- Pregunta para el jurado: cuando cada tienda tenga una IA que vende, ¿quién te defiende a ti?
+- Riesgo a probar: que la discusión se entienda y no parezca teatro.
+
 ## La idea ampliada
 
 Cada venta en cuotas se explica distinto, y por eso no se pueden comparar. El sitio las pasa todas a **las mismas tres preguntas**:
