@@ -8,7 +8,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Estado actual
 
 - **Cierre del concurso:** 11 ene 2027, 11:00 am hora de Perú.
-- **Idea:** sin elegir, entre siete. Recomendada: el taller que diseña contigo (007). Ver [ideas](ideas/README.md).
+- **Idea:** sin elegir, entre ocho. Recomendada: Chaski, el río que avisa (008). Ver [ideas](ideas/README.md).
 - **Sitio:** sin empezar.
 
 ## Pendiente
@@ -29,6 +29,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - Después se propuso la [006](ideas/006-nadie-quiere-ser-el-primero.md): el valor está en lo que saben otras personas, y eso no se encuentra buscando ni leyendo.
 - **El filtro principal del usuario:** la idea vale si sobrevive a Claude en el navegador. Puede ser de venta, si no es genérica. Esto cambia el "nada de apps de venta" de arriba.
 - La 006 no le convence. Se propone la [007](ideas/007-mueble-a-medida.md): el agente conoce el taller por dentro y compromete precio y fecha en nombre del dueño.
+- La 007 tampoco convence: es básica, como cotizar una PC. Se propone la [008](ideas/008-chaski.md), que solo existe si varias páginas se hablan.
 - Falta que el usuario apruebe una y armar un prototipo de una escena.
 
 ### 2026-12-24 (problemas inusuales)

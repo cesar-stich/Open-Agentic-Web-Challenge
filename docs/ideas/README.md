@@ -14,7 +14,8 @@ Estados: **nueva**, **en revisión**, **elegida**, **descartada**.
 | - | Entender el recibo de luz | en reserva: cerca de TariffLedger y HelioDesk |
 | [005](005-cuando-muere-un-familiar.md) | Cuando muere un familiar | en revisión; no convence al usuario |
 | [006](006-nadie-quiere-ser-el-primero.md) | Nadie quiere ser el primero (reclamo en grupo) | en revisión; no convence al usuario |
-| [007](007-mueble-a-medida.md) | El taller que diseña contigo (muebles a medida) | en revisión, recomendada |
+| [007](007-mueble-a-medida.md) | El taller que diseña contigo (muebles a medida) | en revisión; se parece a armar una PC con piezas en stock |
+| [008](008-chaski.md) | Chaski: comunidades de un río que se avisan del huaico | en revisión, recomendada |
 | - | Junta entre amigos: cada uno dice en privado cuándo necesita la plata y el código arma los turnos | nueva |
 | - | Trabajo del hogar: trabajadora y empleador, cada uno con su agente, y el código no deja bajar de lo legal | nueva |
 | - | Pollada solidaria | descartada: al usuario le parece banal y no le entusiasma |
