@@ -1,6 +1,6 @@
 # 009: el trato entre dos que no confían
 
-**Estado:** en revisión (recomendada).
+**Estado:** descartada el 26 de diciembre. Motivo del usuario: es un trato que se hace hablando; no justifica una página.
 
 **Nombre:** falta definir.
 

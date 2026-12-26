@@ -8,7 +8,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Estado actual
 
 - **Cierre del concurso:** 11 ene 2027, 11:00 am hora de Perú.
-- **Idea:** sin elegir, entre nueve. Recomendada: el trato entre dos que no confían (009). Ver [ideas](ideas/README.md).
+- **Idea:** sin elegir, sin contar las descartadas, la recomendada es: ¿qué cocino hoy? (010). Ver [ideas](ideas/README.md).
 - **Sitio:** sin empezar.
 
 ## Pendiente
@@ -31,6 +31,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - La 006 no le convence. Se propone la [007](ideas/007-mueble-a-medida.md): el agente conoce el taller por dentro y compromete precio y fecha en nombre del dueño.
 - La 007 tampoco convence: es básica, como cotizar una PC. Se propone la [008](ideas/008-chaski.md), que solo existe si varias páginas se hablan.
 - Dos filtros más del usuario: que no se resuelva con WhatsApp y que no dependa de gente organizada. Por eso cae la 008 y se propone la [009](ideas/009-sin-adelanto.md).
+- **Otro filtro del usuario:** la página tiene que ser de uso constante y tener sentido sin agente (tienda, producto, información, libros). Cae la 009 y se propone la [010](ideas/010-que-cocino-hoy.md).
 - Falta que el usuario apruebe una y armar un prototipo de una escena.
 
 ### 2026-12-24 (problemas inusuales)
