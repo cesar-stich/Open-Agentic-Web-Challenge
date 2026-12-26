@@ -2,6 +2,8 @@
 
 **Estado:** en revisión (recomendada). Usa la premisa que el usuario ve más fuerte: página normal, de uso frecuente, con un agente que sabe y puede lo que solo el dueño sabe y puede.
 
+**Cambio del 26 de diciembre:** ya no son zapatillas. El usuario notó que nadie las devuelve a los meses, así que la tienda no se enteraría de cómo duran. Pasa a ser una **tienda con taller de laptops y celulares reacondicionados**: vende, da garantía y repara, así que sí ve qué falla, cuándo y cuánto cuesta arreglarlo. El agente también responde "¿lo arreglo o lo boto?". Lo que sigue abajo se escribió con zapatillas; vale el mecanismo, no el producto. Falta buscar si ya existe con este producto.
+
 **Nombre:** falta definir.
 
 **Persona exacta que lo usa:** quien va a comprar zapatillas en línea y no sabe si le van a durar o quedar.

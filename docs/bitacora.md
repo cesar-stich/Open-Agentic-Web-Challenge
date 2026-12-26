@@ -33,6 +33,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - Dos filtros más del usuario: que no se resuelva con WhatsApp y que no dependa de gente organizada. Por eso cae la 008 y se propone la [009](ideas/009-sin-adelanto.md).
 - **Otro filtro del usuario:** la página tiene que ser de uso constante y tener sentido sin agente (tienda, producto, información, libros). Cae la 009 y se propone la [010](ideas/010-que-cocino-hoy.md).
 - La 010 cae por genérica, pero **su premisa es la que el usuario ve más fuerte**: página normal con un agente que sabe y puede lo que solo el dueño. Con ella se propone la [011](ideas/011-la-tienda-que-te-dice-que-no.md).
+- En la 011 se cambian las zapatillas por laptops y celulares con taller: el taller sí ve qué falla con los meses.
 - Falta que el usuario apruebe una y armar un prototipo de una escena.
 
 ### 2026-12-24 (problemas inusuales)
