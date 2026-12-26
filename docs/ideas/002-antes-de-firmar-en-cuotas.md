@@ -19,6 +19,13 @@ Motivo: el usuario no quiere algo que Claude solo ya resuelva, y esta es la idea
 - Pregunta para el jurado: cuando cada tienda tenga una IA que vende, ¿quién te defiende a ti?
 - Riesgo a probar: que la discusión se entienda y no parezca teatro.
 
+### Dónde vive el contexto del vendedor
+
+- En archivos de su propia página: instrucciones del agente, un JSON con precios y reglas, y el contrato. Sin cuentas ni base de datos en el demo.
+- El historial de promesas queda en el navegador del visitante, que lo descarga.
+- Revisados 10 archivos de red el 26 de diciembre: se repite el patrón de agente con instrucciones y acciones que leen datos de su página. Firm Offer además firma ofertas en el servidor de la tienda.
+- **Los más parecidos:** Soi lee un contrato de trabajo y le pregunta también al asistente de la agencia; Demo Lender negocia un préstamo con reglas fijas. Lo que nos separa es anotar lo que promete el vendedor y contrastarlo con el contrato.
+
 ## La idea ampliada
 
 Cada venta en cuotas se explica distinto, y por eso no se pueden comparar. El sitio las pasa todas a **las mismas tres preguntas**:
