@@ -8,7 +8,7 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 ## Estado actual
 
 - **Cierre del concurso:** 11 ene 2027, 11:00 am hora de Perú.
-- **Idea:** sin elegir, entre seis. Recomendada: nadie quiere ser el primero (006). Ver [ideas](ideas/README.md).
+- **Idea:** sin elegir, entre siete. Recomendada: el taller que diseña contigo (007). Ver [ideas](ideas/README.md).
 - **Sitio:** sin empezar.
 
 ## Pendiente
@@ -27,6 +27,8 @@ actualiza al terminar cada tarea. Lo más nuevo va arriba.
 - **Filtro nuevo del usuario:** atacar el desconocimiento de la gente, nada de apps de venta, y que Claude solo no lo resuelva.
 - Vuelve a recomendarse la [002](ideas/002-antes-de-firmar-en-cuotas.md), con un giro: el agente del vendedor contra el tuyo.
 - Después se propuso la [006](ideas/006-nadie-quiere-ser-el-primero.md): el valor está en lo que saben otras personas, y eso no se encuentra buscando ni leyendo.
+- **El filtro principal del usuario:** la idea vale si sobrevive a Claude en el navegador. Puede ser de venta, si no es genérica. Esto cambia el "nada de apps de venta" de arriba.
+- La 006 no le convence. Se propone la [007](ideas/007-mueble-a-medida.md): el agente conoce el taller por dentro y compromete precio y fecha en nombre del dueño.
 - Falta que el usuario apruebe una y armar un prototipo de una escena.
 
 ### 2026-12-24 (problemas inusuales)
